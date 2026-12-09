@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "MyofascialPain.com Curated Bibliographic Index of Myofascial Pain Syndrome and Trigger Point Research"
+message: "If you use this bibliographic dataset in scoping reviews, educational materials, or research workflows, please cite it as below."
+type: dataset
+version: "2026.12"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+url: "https://myofascialpain.com/en/learn/research/"
+authors:
+  - family-names: "Pai"
+    given-names: "Marcus Yu Bin"
+    orcid: "https://orcid.org/0000-0001-8821-7711"
+    affiliation: "Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo"
+keywords:
+  - "myofascial pain syndrome"
+  - "myofascial trigger points"
+  - "physical medicine and rehabilitation"
+  - "dry needling"
+  - "trigger point injection"
+  - "musculoskeletal pain"
+  - "bibliography"
+  - "open dataset"
+abstract: "Structured, open bibliographic index of 300 peer-reviewed publications (2002-2026; 299 with DOIs) on myofascial pain syndrome and trigger points, classified by study design, clinical category, keywords, and anatomical muscle mappings in CSV, JSON, and BibTeX formats."
