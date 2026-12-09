@@ -4,8 +4,10 @@ message: "If you use this bibliographic dataset in scoping reviews, educational 
 type: dataset
 version: "2026.12"
 date-released: "2026-12-09"
+doi: "10.5281/zenodo.25021754"
 license: CC-BY-4.0
 url: "https://myofascialpain.com/en/learn/research/"
+repository-code: "https://github.com/myofascialpain/bibliography"
 authors:
   - family-names: "Pai"
     given-names: "Marcus Yu Bin"

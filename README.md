@@ -1,8 +1,11 @@
 # MyofascialPain.com Curated Bibliographic Index (2002–2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25021754.svg)](https://doi.org/10.5281/zenodo.25021754)
+
 Structured, open bibliographic index of **300 peer-reviewed studies** on myofascial pain syndrome (MPS), myofascial trigger points (MTrPs), diagnostic imaging and assessment, pain mechanisms, and multimodal clinical management, curated for the open-access educational platform [MyofascialPain.com](https://myofascialpain.com/en/learn/research/).
 
 - **Curator:** Marcus Yu Bin Pai, MD, PhD — Physical Medicine & Rehabilitation and Pain Medicine, Hospital das Clínicas da Faculdade de Medicina da Universidade de São Paulo (HCFMUSP), São Paulo, Brazil ([ORCID 0000-0001-8821-7711](https://orcid.org/0000-0001-8821-7711) · [Wikidata Q142409564](https://www.wikidata.org/wiki/Q142409564))
+- **DOI (Zenodo):** [10.5281/zenodo.25021754](https://doi.org/10.5281/zenodo.25021754) *(concept DOI: [10.5281/zenodo.25021753](https://doi.org/10.5281/zenodo.25021753))*
 - **Version:** `2026.12` (released `2026-12-09`)
 - **Coverage:** `300` unique peer-reviewed publications (`2002–2026`), `299` with verified DOIs (`99.7%`), `168` linked to canonical anatomical muscle identifiers
 - **Formats:** CSV (`data/myofascial_pain_bibliography.csv`), JSON (`data/myofascial_pain_bibliography.json`), BibTeX (`data/myofascial_pain_bibliography.bib`)
@@ -106,4 +109,4 @@ table(bib$study_type)
 
 See [`CITATION.cff`](CITATION.cff).
 
-> Pai, M. Y. B. (2026). *MyofascialPain.com Curated Bibliographic Index of Myofascial Pain Syndrome and Trigger Point Research (Version 2026.12)* [Dataset]. https://myofascialpain.com/en/learn/research/
+> Pai, M. Y. B. (2026). *MyofascialPain.com Curated Bibliographic Index of Myofascial Pain Syndrome and Trigger Point Research (Version 2026.12)* [Dataset]. Zenodo. https://doi.org/10.5281/zenodo.25021754
